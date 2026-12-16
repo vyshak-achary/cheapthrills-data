@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -4093,6 +4093,131 @@
         "الضرائب والرسوم إضافية",
         "حسب التوفر"
       ]
+    },
+    {
+      "id": "madinat-festive-market-2026",
+      "title": "Madinat Jumeirah Festive Market: free entry",
+      "venue": "Fort Island, Madinat Jumeirah",
+      "area": "Umm Suqeim",
+      "emirate": "Dubai",
+      "category": "Events",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "Seasonal Christmas market on Fort Island at Madinat Jumeirah with festive stalls and food. Entry is free; what you buy is paid.",
+      "howToClaim": "Walk in during opening hours. Entry is free on a first come, first served basis.",
+      "conditions": [
+        "Free entry, first come first served",
+        "Parking is limited; a taxi is recommended",
+        "Paid parking at Madinat Jumeirah Conference Centre or Souk Madinat Jumeirah"
+      ],
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-27",
+      "hours": "Mon–Thu 3 pm–late · Fri–Sun 12 pm–late",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "Jumeirah (official)",
+      "sourceUrl": "https://www.jumeirah.com/en/stay/dubai/madinat-jumeirah/experiences/madinat-jumeirah-festive-market",
+      "lat": 25.1328,
+      "lng": 55.1843,
+      "precise": false,
+      "navQuery": "Madinat Jumeirah Fort Island Umm Suqeim Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-16",
+      "title_ar": "السوق الاحتفالي في مدينة جميرا: دخول مجاني",
+      "area_ar": "أم سقيم",
+      "badge_ar": "مجاني",
+      "description_ar": "سوق موسمي لعيد الميلاد في مدينة جميرا يضم أكشاكًا احتفالية ومأكولات. الدخول مجاني والمشتريات مدفوعة.",
+      "howToClaim_ar": "ادخل خلال ساعات العمل. الدخول مجاني حسب أسبقية الحضور.",
+      "conditions_ar": [
+        "دخول مجاني حسب أسبقية الحضور",
+        "المواقف محدودة ويُنصح باستخدام سيارة أجرة",
+        "مواقف مدفوعة في مركز مؤتمرات مدينة جميرا أو سوق مدينة جميرا"
+      ],
+      "hours_ar": "الإثنين–الخميس 3 م–وقت متأخر · الجمعة–الأحد 12 ظهرًا–وقت متأخر"
+    },
+    {
+      "id": "f1h2o-sharjah-2026",
+      "title": "F1H2O powerboat racing on Khalid Lagoon: free to watch",
+      "venue": "Khalid Lagoon and Al Majaz Waterfront",
+      "area": "Al Majaz, Sharjah Corniche",
+      "emirate": "Sharjah",
+      "category": "Events",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "The F1H2O World Championship powerboat races return to Sharjah's Khalid Lagoon for three days. Spectators can watch for free from the Corniche and waterfront.",
+      "howToClaim": "Go to Sharjah Corniche or Al Majaz Waterfront along Khalid Lagoon during the sessions. No ticket is needed to watch.",
+      "conditions": [
+        "Free viewing around the lagoon",
+        "VIP hospitality is sold separately"
+      ],
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "hours": "Fri practice 2 pm · Sat sprint races 3:10 pm · Sun Grand Prix 3:10 pm",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "Visit Sharjah (official)",
+      "sourceUrl": "https://www.visitsharjah.com/events/sharjah-world-championship-week/",
+      "lat": 25.3262,
+      "lng": 55.3862,
+      "precise": false,
+      "navQuery": "Al Majaz Waterfront Khalid Lagoon Sharjah",
+      "familyFriendly": true,
+      "addedOn": "2026-12-16",
+      "title_ar": "سباق الزوارق السريعة F1H2O في بحيرة خالد: مشاهدة مجانية",
+      "venue_ar": "بحيرة خالد وواجهة المجاز المائية",
+      "area_ar": "المجاز، كورنيش الشارقة",
+      "badge_ar": "مجاني",
+      "description_ar": "تعود سباقات بطولة العالم للزوارق السريعة F1H2O إلى بحيرة خالد في الشارقة لمدة ثلاثة أيام، ويمكن للجمهور مشاهدتها مجانًا من الكورنيش والواجهة المائية.",
+      "howToClaim_ar": "توجّه إلى كورنيش الشارقة أو واجهة المجاز المائية على بحيرة خالد خلال أوقات السباقات. لا تحتاج إلى تذكرة للمشاهدة.",
+      "conditions_ar": [
+        "المشاهدة مجانية حول البحيرة",
+        "ضيافة كبار الشخصيات تُباع بشكل منفصل"
+      ],
+      "hours_ar": "الجمعة تجارب 2 م · السبت سباقات السرعة 3:10 م · الأحد الجائزة الكبرى 3:10 م"
+    },
+    {
+      "id": "nye-burj-khalifa-2027",
+      "title": "New Year's Eve fireworks at Burj Khalifa: free public viewing",
+      "venue": "Downtown Dubai public viewing areas (Sheikh Mohammed bin Rashid Boulevard)",
+      "area": "Downtown Dubai",
+      "emirate": "Dubai",
+      "category": "Events",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "Watch the midnight fireworks and light show at Burj Khalifa to welcome 2027. The designated public viewing areas in Downtown Dubai are free.",
+      "howToClaim": "Arrive early on 31 December and head to a public viewing area such as Sheikh Mohammed bin Rashid Boulevard. Take the Metro to Burj Khalifa/Dubai Mall station.",
+      "conditions": [
+        "No tickets needed for public viewing areas",
+        "First come, first served",
+        "Dubai Mall Promenade is for restaurant guests with bookings only",
+        "Burj Park is a separate paid area"
+      ],
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": "Festivities from 6 pm · fireworks at midnight",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "The National (15 Dec 2026)",
+      "sourceUrl": "https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/07/dubai-fireworks-2027-abu-dhabi-nye-uae-locations-where-to-watch/",
+      "lat": 25.1945,
+      "lng": 55.277,
+      "precise": false,
+      "navQuery": "Sheikh Mohammed bin Rashid Boulevard Downtown Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-16",
+      "title_ar": "ألعاب نارية ليلة رأس السنة عند برج خليفة: مشاهدة عامة مجانية",
+      "venue_ar": "مناطق المشاهدة العامة في وسط مدينة دبي (بوليفارد الشيخ محمد بن راشد)",
+      "area_ar": "وسط مدينة دبي",
+      "badge_ar": "مجاني",
+      "description_ar": "شاهد عرض الألعاب النارية والأضواء عند برج خليفة في منتصف الليل لاستقبال عام 2027. مناطق المشاهدة العامة المخصصة في وسط مدينة دبي مجانية.",
+      "howToClaim_ar": "احضر مبكرًا يوم 31 ديسمبر وتوجّه إلى إحدى مناطق المشاهدة العامة مثل بوليفارد الشيخ محمد بن راشد. استخدم المترو إلى محطة برج خليفة/دبي مول.",
+      "conditions_ar": [
+        "لا حاجة إلى تذاكر لمناطق المشاهدة العامة",
+        "حسب أسبقية الحضور",
+        "ممشى دبي مول مخصص لرواد المطاعم أصحاب الحجوزات فقط",
+        "برج بارك منطقة منفصلة مدفوعة"
+      ],
+      "hours_ar": "الاحتفالات من 6 م · الألعاب النارية عند منتصف الليل"
     }
   ]
 }
