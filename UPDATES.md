@@ -20,3 +20,8 @@ Every change to `deals.json` is logged here, newest at the bottom.
 ## 2026-12-16 · automatic clean-up (version 6)
 - Removed (ended 2026-12-15): Special deals at the Blue Souq — Central Souq (Blue Souq), Sharjah
 - Removed (ended 2026-12-15): Special deals at Souq Al Arsah — Souq Al Arsah, Sharjah
+
+## 2026-12-17 · daily research (version 7)
+- Added: JLT Winterfest: free festive evenings — JLT Park, Gate 2, Dubai · FREE/FREE · 2026-12-12 to 2026-12-20 · source: JLT (official) https://jlt.ae/calendar/winterfest
+- Added: New Year's Eve at JLT Park: free entry — JLT Park, Gate 2, Dubai · FREE/FREE · 2026-12-31 · source: JLT (official) https://jlt.ae/calendar/new-years-eve
+- Skipped: Souk Al Freej 5th season (visitor entry not stated by Dubai Municipality; Visit Dubai listing gives different venue and dates); Hatta Winter festivals (still no price stated); Coca-Cola Arena Winter Market and Winter District (price not stated); SMA winter programme incl. Lamma at Sharjah Archaeology Museum and Sharjah Aquarium Carnival (no price stated); Sikkat Dibba 2, Dibba Al Hisn (source says entry fees not announced); Dubai Frame / Zabeel Park NYE show (price and times not stated); e& MOTB Season 14 (year and venue unclear on Visit Dubai listing); Storytime with Mrs Claus, Novotel Al Barsha (unclear if open to non-guests); Masfout Festival, Ajman (WAM article could not be opened); Ajman Food Festival (latest official source is from 2025); Sharjah and Ajman NYE 2027 fireworks (not yet announced).

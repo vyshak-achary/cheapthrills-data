@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -4142,6 +4142,84 @@
         "برج بارك منطقة منفصلة مدفوعة"
       ],
       "hours_ar": "الاحتفالات من 6 م · الألعاب النارية عند منتصف الليل"
+    },
+    {
+      "id": "jlt-winterfest-2026",
+      "title": "JLT Winterfest: free festive evenings",
+      "venue": "JLT Park, Gate 2",
+      "area": "Jumeirah Lakes Towers",
+      "emirate": "Dubai",
+      "category": "Events",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "Nine-night Christmas festival in JLT Park with a nightly tree lighting, Santa's Grotto, around 30 market stalls and a kids' zone with crafts and a snow area. Entry is free; what you buy is paid.",
+      "howToClaim": "Register free online through the Register Now link on the JLT Winterfest page, then go to JLT Park Gate 2 during opening hours. Nearest metro: Sobha Realty (Red Line), Exit 1.",
+      "conditions": [
+        "Entry is free for everyone",
+        "Paid parking in Clusters O and P and at JLT Park"
+      ],
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-20",
+      "hours": "Weekdays 4 pm–9 pm · Weekends 4 pm–10 pm",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "JLT (official)",
+      "sourceUrl": "https://jlt.ae/calendar/winterfest",
+      "lat": 25.0712,
+      "lng": 55.1432,
+      "precise": false,
+      "navQuery": "JLT Park Gate 2 Jumeirah Lakes Towers Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-17",
+      "title_ar": "مهرجان الشتاء في أبراج بحيرات جميرا: أمسيات احتفالية مجانية",
+      "area_ar": "أبراج بحيرات جميرا",
+      "badge_ar": "مجاني",
+      "description_ar": "مهرجان لعيد الميلاد لمدة تسع ليالٍ في حديقة أبراج بحيرات جميرا، يشمل إضاءة الشجرة كل مساء وكوخ سانتا ونحو 30 كشكًا للتسوق ومنطقة للأطفال فيها أنشطة يدوية ومنطقة ثلج. الدخول مجاني والمشتريات مدفوعة.",
+      "howToClaim_ar": "سجّل مجانًا عبر رابط Register Now في صفحة المهرجان، ثم توجّه إلى البوابة 2 في حديقة أبراج بحيرات جميرا خلال ساعات العمل. أقرب محطة مترو: صبحا العقارية (الخط الأحمر)، المخرج 1.",
+      "conditions_ar": [
+        "الدخول مجاني للجميع",
+        "المواقف مدفوعة في المجموعتين O وP وفي حديقة أبراج بحيرات جميرا"
+      ],
+      "hours_ar": "أيام الأسبوع 4 م–9 م · عطلة نهاية الأسبوع 4 م–10 م"
+    },
+    {
+      "id": "jlt-nye-2027",
+      "title": "New Year's Eve at JLT Park: free entry",
+      "venue": "JLT Park, Gate 2",
+      "area": "Jumeirah Lakes Towers",
+      "emirate": "Dubai",
+      "category": "Events",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "Community countdown to 2027 in JLT Park with music, entertainment, festive décor and arts and crafts stations for children. Entry is free.",
+      "howToClaim": "Go to JLT Park Gate 2 (Cluster P) from 8 pm on 31 December. No registration is required.",
+      "conditions": [
+        "Entry is free",
+        "Programme details are still being finalised by the organiser"
+      ],
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": "From 8 pm",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "JLT (official)",
+      "sourceUrl": "https://jlt.ae/calendar/new-years-eve",
+      "lat": 25.0712,
+      "lng": 55.1432,
+      "precise": false,
+      "navQuery": "JLT Park Gate 2 Cluster P Jumeirah Lakes Towers Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-17",
+      "title_ar": "ليلة رأس السنة في حديقة أبراج بحيرات جميرا: دخول مجاني",
+      "area_ar": "أبراج بحيرات جميرا",
+      "badge_ar": "مجاني",
+      "description_ar": "احتفال مجتمعي بالعد التنازلي لعام 2027 في حديقة أبراج بحيرات جميرا مع موسيقى وعروض ترفيهية وزينة احتفالية وركن للفنون والأشغال اليدوية للأطفال. الدخول مجاني.",
+      "howToClaim_ar": "توجّه إلى البوابة 2 في حديقة أبراج بحيرات جميرا (المجموعة P) ابتداءً من الساعة 8 مساءً يوم 31 ديسمبر. لا يلزم التسجيل.",
+      "conditions_ar": [
+        "الدخول مجاني",
+        "تفاصيل البرنامج لا تزال قيد الإعداد لدى المنظمين"
+      ],
+      "hours_ar": "من الساعة 8 مساءً"
     }
   ]
 }
