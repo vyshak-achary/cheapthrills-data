@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -4220,6 +4220,85 @@
         "تفاصيل البرنامج لا تزال قيد الإعداد لدى المنظمين"
       ],
       "hours_ar": "من الساعة 8 مساءً"
+    },
+    {
+      "id": "al-fahidi-fort-museum",
+      "title": "Al Fahidi Fort Museum: AED 25 entry",
+      "venue": "Al Fahidi Fort",
+      "area": "Al Fahidi Historical District, Bur Dubai",
+      "emirate": "Dubai",
+      "category": "Culture",
+      "type": "LOWCOST",
+      "badge": "AED 25",
+      "description": "Dubai's oldest building reopened in November 2026 as a museum on the city's history, after six years of restoration. One standard ticket also covers the nearby Coins Museum.",
+      "howToClaim": "Buy a standard ticket at the fort and visit during opening hours.",
+      "conditions": [
+        "Standard entry AED 25",
+        "Includes admission to the nearby Coins Museum"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "hours": "Daily 10 am–8 pm",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "The National (26 Nov 2026)",
+      "sourceUrl": "https://www.thenationalnews.com/arts-culture/2026/11/26/inside-al-fahidi-fort-museum-dubais-oldest-building-reopens-with-a-new-story-to-tell/",
+      "lat": 25.2632,
+      "lng": 55.2972,
+      "precise": false,
+      "navQuery": "Al Fahidi Fort Al Fahidi Historical District Bur Dubai Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-18",
+      "title_ar": "متحف حصن الفهيدي: الدخول بـ 25 درهم",
+      "venue_ar": "حصن الفهيدي",
+      "area_ar": "حي الفهيدي التاريخي، بر دبي",
+      "badge_ar": "25 درهم",
+      "description_ar": "أقدم مبنى في دبي أعيد افتتاحه في نوفمبر 2026 متحفًا يروي تاريخ المدينة بعد ست سنوات من الترميم. وتشمل التذكرة العادية أيضًا دخول متحف العملات القريب.",
+      "howToClaim_ar": "اشترِ تذكرة عادية من الحصن وقم بالزيارة خلال ساعات العمل.",
+      "conditions_ar": [
+        "الدخول العادي 25 درهم",
+        "تشمل دخول متحف العملات القريب"
+      ],
+      "hours_ar": "يوميًا 10 ص–8 م"
+    },
+    {
+      "id": "marsa-boulevard-s3",
+      "title": "Marsa Boulevard: free-entry creekside season",
+      "venue": "Marsa Boulevard",
+      "area": "Dubai Festival City (Al Kheeran)",
+      "emirate": "Dubai",
+      "category": "Outdoors",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "Seasonal waterfront promenade on Dubai Creek near Dubai Festival City Mall, now in its third season, with a botanical garden and more than 20 food and drink vendors. Entry is free; food and drinks are paid.",
+      "howToClaim": "Just walk in. It is near Dubai Festival City Mall on the creek.",
+      "conditions": [
+        "Entry is free",
+        "Food and drinks paid separately"
+      ],
+      "startDate": "2026-10-30",
+      "endDate": null,
+      "hours": "",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "What's On (3 Dec 2026)",
+      "sourceUrl": "https://whatson.ae/2026/10/brilliant-new-things-to-do-dubai-this-month",
+      "lat": 25.2238,
+      "lng": 55.3489,
+      "precise": false,
+      "navQuery": "Marsa Boulevard Dubai Festival City Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-18",
+      "title_ar": "مرسى بوليفارد: موسم على ضفاف الخور بدخول مجاني",
+      "venue_ar": "مرسى بوليفارد",
+      "area_ar": "دبي فستيفال سيتي (الخيران)",
+      "badge_ar": "مجاني",
+      "description_ar": "ممشى موسمي على خور دبي بالقرب من دبي فستيفال سيتي مول في موسمه الثالث، يضم حديقة نباتية وأكثر من 20 منفذًا للطعام والمشروبات. الدخول مجاني والطعام والمشروبات مدفوعة.",
+      "howToClaim_ar": "ادخل مباشرة. يقع بالقرب من دبي فستيفال سيتي مول على الخور.",
+      "conditions_ar": [
+        "الدخول مجاني",
+        "الطعام والمشروبات تُدفع بشكل منفصل"
+      ]
     }
   ]
 }
