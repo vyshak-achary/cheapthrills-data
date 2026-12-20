@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -4299,6 +4299,47 @@
         "الدخول مجاني",
         "الطعام والمشروبات تُدفع بشكل منفصل"
       ]
+    },
+    {
+      "id": "waterfront-market-festive-2026",
+      "title": "Waterfront Market festive season: free entry and kids' activities",
+      "venue": "Waterfront Market",
+      "area": "Deira",
+      "emirate": "Dubai",
+      "category": "Events",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "Dubai's big fresh-food market has a seafood-themed festive season with a sea-inspired festive tree for photos, entertainment, and free children's workshops and arts and crafts. Entry is free; food is paid.",
+      "howToClaim": "Visit Waterfront Market between 4 pm and 9 pm. For the free children's activities, register your children at the Customer Service Desk.",
+      "conditions": [
+        "Entry is free",
+        "Children's activities are free; register at the Customer Service Desk",
+        "Food and dining paid separately"
+      ],
+      "startDate": "2026-12-10",
+      "endDate": "2027-01-07",
+      "hours": "Daily 4 pm–9 pm",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "What's On (15 Dec 2026)",
+      "sourceUrl": "https://whatson.ae/2026/12/head-to-waterfront-market-for-the-freshest-festive-seafood-themed-festival/",
+      "lat": 25.284,
+      "lng": 55.324,
+      "precise": false,
+      "navQuery": "Waterfront Market Deira Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-20",
+      "title_ar": "الموسم الاحتفالي في واترفرونت ماركت: دخول مجاني وأنشطة للأطفال",
+      "area_ar": "ديرة",
+      "badge_ar": "مجاني",
+      "description_ar": "يقدّم أكبر سوق للأطعمة الطازجة في دبي موسمًا احتفاليًا بطابع بحري، يضم شجرة احتفالية مستوحاة من البحر لالتقاط الصور، وعروضًا ترفيهية، وورش عمل وأنشطة فنية مجانية للأطفال. الدخول مجاني والطعام مدفوع.",
+      "howToClaim_ar": "زر واترفرونت ماركت بين الساعة 4 عصرًا و9 مساءً. للمشاركة في أنشطة الأطفال المجانية، سجّل أطفالك لدى مكتب خدمة العملاء.",
+      "conditions_ar": [
+        "الدخول مجاني",
+        "أنشطة الأطفال مجانية مع التسجيل لدى مكتب خدمة العملاء",
+        "الطعام والمطاعم تُدفع بشكل منفصل"
+      ],
+      "hours_ar": "يوميًا 4 م–9 م"
     }
   ]
 }
