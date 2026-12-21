@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -4261,6 +4261,52 @@
         "الطعام والمطاعم تُدفع بشكل منفصل"
       ],
       "hours_ar": "يوميًا 4 م–9 م"
+    },
+    {
+      "id": "motor-show-sharjah-khorfakkan-2027",
+      "title": "The Motor Show Sharjah: free car show at Khorfakkan Beach",
+      "venue": "Khorfakkan Beach",
+      "area": "Khorfakkan",
+      "emirate": "Sharjah",
+      "category": "Events",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "The final stop of Shurooq's four-venue car show brings modified and performance cars to the Khorfakkan waterfront for one evening, with live music, mascots, kids' entertainment and food stalls.",
+      "howToClaim": "Walk in between 4 pm and 9 pm on the day; visitors do not need to register. Car owners who want to display a car arrange it through UAE Car Clubs (@ucc.uae).",
+      "conditions": [
+        "Entry is free",
+        "Visitors cannot bring their own cars into the show",
+        "Motorcycles and bikes are not part of the event",
+        "Children must be supervised at all times",
+        "Timings and activities may change"
+      ],
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "hours": "Sat 16 Jan, 4 pm–9 pm",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "Shurooq / Discover Shurooq (official)",
+      "sourceUrl": "https://discovershurooq.ae/events/sharjah-motor-fest/",
+      "lat": 25.344,
+      "lng": 56.356,
+      "precise": false,
+      "navQuery": "Khorfakkan Beach, Khorfakkan, Sharjah",
+      "familyFriendly": true,
+      "addedOn": "2026-12-21",
+      "title_ar": "معرض الشارقة للسيارات: عرض سيارات مجاني على شاطئ خورفكان",
+      "venue_ar": "شاطئ خورفكان",
+      "area_ar": "خورفكان",
+      "badge_ar": "مجاني",
+      "description_ar": "المحطة الأخيرة من معرض السيارات الذي تنظمه «شروق» في أربع وجهات، ويجمع سيارات معدّلة وعالية الأداء على واجهة خورفكان البحرية لأمسية واحدة، مع موسيقى حية وشخصيات كرتونية وفعاليات للأطفال وأكشاك طعام.",
+      "howToClaim_ar": "احضر بين الساعة 4 عصرًا و9 مساءً في يوم الفعالية؛ لا يحتاج الزوار إلى التسجيل. يمكن لمالكي السيارات الراغبين في عرض سياراتهم التنسيق عبر نوادي سيارات الإمارات (@ucc.uae).",
+      "conditions_ar": [
+        "الدخول مجاني",
+        "لا يُسمح للزوار بإدخال سياراتهم الخاصة إلى المعرض",
+        "الدراجات النارية والهوائية ليست ضمن الفعالية",
+        "يجب الإشراف على الأطفال في جميع الأوقات",
+        "قد تتغير المواعيد والأنشطة"
+      ],
+      "hours_ar": "السبت 16 يناير، 4 م–9 م"
     }
   ]
 }
