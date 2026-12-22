@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -4307,6 +4307,52 @@
         "قد تتغير المواعيد والأنشطة"
       ],
       "hours_ar": "السبت 16 يناير، 4 م–9 م"
+    },
+    {
+      "id": "dubai-desert-classic-2027-free-days",
+      "title": "Hero Dubai Desert Classic: free entry Thursday and Friday",
+      "venue": "Emirates Golf Club",
+      "area": "Emirates Hills",
+      "emirate": "Dubai",
+      "category": "Events",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "Watch the world's top golfers at the 2027 Hero Dubai Desert Classic for free on the first two tournament days. Under-17s get in free on all four days.",
+      "howToClaim": "Register for a free General Admission ticket on dubaidesertclassic.com before you go, then show the digital ticket in the app at the gate. Gates open at 7 am.",
+      "conditions": [
+        "Free General Admission for adults on Thursday 21 and Friday 22 January only",
+        "Saturday and Sunday General Admission costs AED 110",
+        "Everyone aged 3 and over needs a registered ticket",
+        "Under-17s go free on all four days but must be with an adult",
+        "No public parking; the organiser recommends the metro, bus or taxi"
+      ],
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-22",
+      "hours": "Gates open 7 am",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "Hero Dubai Desert Classic (official)",
+      "sourceUrl": "https://dubaidesertclassic.com/event-tickets",
+      "lat": 25.0895,
+      "lng": 55.1605,
+      "precise": false,
+      "navQuery": "Emirates Golf Club, Emirates Hills, Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-22",
+      "title_ar": "بطولة هيرو دبي ديزرت كلاسيك للغولف: دخول مجاني يومي الخميس والجمعة",
+      "venue_ar": "نادي الإمارات للغولف",
+      "area_ar": "تلال الإمارات",
+      "badge_ar": "مجاني",
+      "description_ar": "شاهد نخبة لاعبي الغولف في العالم خلال بطولة هيرو دبي ديزرت كلاسيك 2027 مجانًا في أول يومين من البطولة. ويدخل من هم دون 17 عامًا مجانًا طوال الأيام الأربعة.",
+      "howToClaim_ar": "سجّل للحصول على تذكرة دخول عام مجانية عبر موقع dubaidesertclassic.com قبل الحضور، ثم أظهر التذكرة الرقمية في التطبيق عند البوابة. تفتح البوابات الساعة 7 صباحًا.",
+      "conditions_ar": [
+        "الدخول العام مجاني للبالغين يومي الخميس 21 والجمعة 22 يناير فقط",
+        "تذكرة الدخول العام يومي السبت والأحد بسعر 110 درهم",
+        "يحتاج كل من يبلغ 3 سنوات فأكثر إلى تذكرة مسجّلة",
+        "الدخول مجاني لمن هم دون 17 عامًا طوال الأيام الأربعة بشرط مرافقة شخص بالغ",
+        "لا توجد مواقف عامة للسيارات؛ ويوصي المنظمون باستخدام المترو أو الحافلة أو سيارة الأجرة"
+      ],
+      "hours_ar": "تفتح البوابات 7 صباحًا"
     }
   ]
 }
