@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -4353,6 +4353,49 @@
         "لا توجد مواقف عامة للسيارات؛ ويوصي المنظمون باستخدام المترو أو الحافلة أو سيارة الأجرة"
       ],
       "hours_ar": "تفتح البوابات 7 صباحًا"
+    },
+    {
+      "id": "dubai-safari-park-festive-2-plus-2-2026",
+      "title": "Dubai Safari Park: buy 2 Safari Bundles, get 2 free",
+      "venue": "Dubai Safari Park",
+      "area": "Al Warqa'a",
+      "emirate": "Dubai",
+      "category": "Outdoors",
+      "type": "BUNDLE",
+      "badge": "2+2 FREE",
+      "description": "For the festive season, Dubai Safari Park is selling four Safari Bundles for the price of two. Each bundle covers all six zones, the Explorer Safari tour, the shuttle train and a short Arabian Desert Safari.",
+      "howToClaim": "Book the Buy 2 Get 2 Free Safari Bundle in the Offers tab of the Dubai Safari Park tickets page for a visit between 18 and 27 December, and read the offer terms before booking.",
+      "conditions": [
+        "Valid for visits from 18 to 27 December 2026",
+        "AED 250 buys four Safari Bundles",
+        "Offer terms and conditions apply"
+      ],
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-27",
+      "hours": "Daily 9am–6pm, last entry 5pm",
+      "typicalSavingAED": null,
+      "savingNote": "Works out at AED 62.50 per person for a full Safari Bundle.",
+      "sourceName": "Dubai Safari Park (official)",
+      "sourceUrl": "https://dubaisafari.ae/tickets/?tab=offers",
+      "lat": 25.177,
+      "lng": 55.432,
+      "precise": false,
+      "navQuery": "Dubai Safari Park, Al Warqa'a, Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-23",
+      "title_ar": "دبي سفاري بارك: اشترِ باقتي سفاري واحصل على باقتين مجانًا",
+      "venue_ar": "دبي سفاري بارك",
+      "area_ar": "الورقاء",
+      "badge_ar": "2+2 مجانًا",
+      "description_ar": "بمناسبة موسم الأعياد، يبيع دبي سفاري بارك أربع باقات سفاري بسعر باقتين. وتشمل كل باقة المناطق الست وجولة إكسبلورر سفاري والقطار المكوكي ورحلة قصيرة في الصحراء العربية.",
+      "howToClaim_ar": "احجز عرض «اشترِ 2 واحصل على 2 مجانًا» لباقة السفاري من قسم العروض في صفحة تذاكر دبي سفاري بارك لزيارة بين 18 و27 ديسمبر، واطّلع على شروط العرض قبل الحجز.",
+      "conditions_ar": [
+        "صالح للزيارات من 18 إلى 27 ديسمبر 2026",
+        "250 درهمًا مقابل أربع باقات سفاري",
+        "تطبق شروط وأحكام العرض"
+      ],
+      "hours_ar": "يوميًا 9 ص–6 م، وآخر دخول 5 م",
+      "savingNote_ar": "تعادل 62.50 درهمًا للشخص مقابل باقة سفاري كاملة."
     }
   ]
 }
