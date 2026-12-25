@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -3976,46 +3976,6 @@
       "savingNote_ar": "خصم 25% للطلاب.",
       "conditions_ar": [
         "تلزم بطاقة طالب سارية"
-      ]
-    },
-    {
-      "id": "fairmont-late-escape",
-      "title": "Fairmont Ajman: kids stay & eat free",
-      "venue": "Fairmont Ajman",
-      "area": "Ajman Corniche",
-      "emirate": "Ajman",
-      "category": "Outdoors",
-      "type": "BUNDLE",
-      "badge": "KIDS FREE",
-      "description": "Room offer with daily breakfast, 20% off dining and free stay and dining for up to two children under 12.",
-      "howToClaim": "Book the 'Late Escape' offer on the Fairmont Ajman website by 24 December.",
-      "conditions": [
-        "Stays up to 24 Dec 2026",
-        "Taxes and fees extra",
-        "Subject to availability"
-      ],
-      "startDate": null,
-      "endDate": "2026-12-24",
-      "hours": "",
-      "typicalSavingAED": null,
-      "savingNote": "",
-      "sourceName": "Fairmont Ajman, Late Escape offer",
-      "sourceUrl": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/Late-Escape-with-Breakfast-Dining-Privileges.html",
-      "lat": 25.4285,
-      "lng": 55.4445,
-      "precise": false,
-      "navQuery": "Fairmont Ajman",
-      "familyFriendly": true,
-      "title_ar": "فيرمونت عجمان: إقامة ووجبات مجانية للأطفال",
-      "venue_ar": "فيرمونت عجمان",
-      "area_ar": "كورنيش عجمان",
-      "badge_ar": "الأطفال مجانًا",
-      "description_ar": "عرض غرف يشمل الإفطار يوميًا وخصم 20% على المطاعم وإقامة ووجبات مجانية لطفلين دون 12 عامًا.",
-      "howToClaim_ar": "احجز عرض «Late Escape» على موقع فيرمونت عجمان قبل 24 ديسمبر.",
-      "conditions_ar": [
-        "الإقامات حتى 24 ديسمبر 2026",
-        "الضرائب والرسوم إضافية",
-        "حسب التوفر"
       ]
     },
     {
