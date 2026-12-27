@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -118,43 +118,6 @@
       "conditions_ar": [
         "الدخول مجاني",
         "المشتريات تُدفع بشكل منفصل"
-      ]
-    },
-    {
-      "id": "expo-winter-clearance-2026",
-      "title": "Winter Clearance Sale",
-      "venue": "Expo Centre Sharjah",
-      "area": "Al Taawun",
-      "category": "Shopping",
-      "type": "DISCOUNT",
-      "badge": "SALE",
-      "description": "Consumer sale exhibition with deals and discounts from retailers, brands and fashion and accessories houses.",
-      "howToClaim": "Visit Expo Centre Sharjah during the sale dates. Check the organiser's page for daily hours and any entry fee before you go.",
-      "conditions": [
-        "Discounts vary by exhibitor"
-      ],
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-27",
-      "hours": "See expo-centre.ae for daily hours",
-      "typicalSavingAED": null,
-      "savingNote": "",
-      "sourceName": "Expo Centre Sharjah events calendar",
-      "sourceUrl": "https://expo-centre.ae/events/",
-      "lat": 25.310715,
-      "lng": 55.370354,
-      "precise": true,
-      "navQuery": "Expo Centre Sharjah",
-      "familyFriendly": true,
-      "emirate": "Sharjah",
-      "title_ar": "تخفيضات نهاية الشتاء",
-      "venue_ar": "إكسبو سنتر الشارقة",
-      "area_ar": "التعاون",
-      "badge_ar": "تخفيضات",
-      "description_ar": "معرض تخفيضات استهلاكي بعروض وخصومات من متاجر وعلامات تجارية ودور أزياء وإكسسوارات.",
-      "howToClaim_ar": "زر إكسبو سنتر الشارقة خلال فترة التخفيضات. راجع صفحة المنظم لمعرفة ساعات العمل اليومية وأي رسوم دخول قبل الذهاب.",
-      "hours_ar": "راجع expo-centre.ae لساعات العمل اليومية",
-      "conditions_ar": [
-        "تختلف الخصومات حسب العارض"
       ]
     },
     {
@@ -621,42 +584,6 @@
       "description_ar": "عرض متعدد الوسائط على الماء بالليزر والنوافير والنار والإسقاطات الضوئية.",
       "howToClaim_ar": "شاهد من واجهة فستيفال باي المائية. لا حاجة لتذكرة.",
       "hours_ar": "يوميًا 7:45 م و9 م (تحقق في اليوم نفسه)"
-    },
-    {
-      "id": "beach-canteen-2026",
-      "title": "etisalat Beach Canteen",
-      "venue": "Nessnass Beach",
-      "area": "Jumeirah",
-      "emirate": "Dubai",
-      "category": "Events",
-      "type": "FREE",
-      "badge": "FREE",
-      "description": "A beachside food festival with 50+ food concepts, kids' activities and free Sunday sunset concerts during DSF.",
-      "howToClaim": "Free entry. Pay only for the food you buy.",
-      "conditions": [
-        "Food and activities paid separately"
-      ],
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-27",
-      "hours": "",
-      "typicalSavingAED": null,
-      "savingNote": "",
-      "sourceName": "tbreak, DSF 2026-27 guide (3 Dec 2026)",
-      "sourceUrl": "https://tbreak.com/dubai-shopping-festival-2026-27/",
-      "lat": 25.2088,
-      "lng": 55.2392,
-      "precise": false,
-      "navQuery": "Nessnass Beach Jumeirah Dubai",
-      "familyFriendly": true,
-      "title_ar": "بيتش كانتين من اتصالات",
-      "venue_ar": "شاطئ نسناس",
-      "area_ar": "جميرا",
-      "badge_ar": "مجاني",
-      "description_ar": "مهرجان طعام على الشاطئ يضم أكثر من 50 مفهومًا للطعام وأنشطة للأطفال وحفلات مجانية عند الغروب أيام الأحد خلال مهرجان دبي للتسوق.",
-      "howToClaim_ar": "الدخول مجاني. ادفع فقط ثمن الطعام الذي تشتريه.",
-      "conditions_ar": [
-        "الطعام والأنشطة تُدفع بشكل منفصل"
-      ]
     },
     {
       "id": "global-village-s31",
@@ -3979,47 +3906,6 @@
       ]
     },
     {
-      "id": "madinat-festive-market-2026",
-      "title": "Madinat Jumeirah Festive Market: free entry",
-      "venue": "Fort Island, Madinat Jumeirah",
-      "area": "Umm Suqeim",
-      "emirate": "Dubai",
-      "category": "Events",
-      "type": "FREE",
-      "badge": "FREE",
-      "description": "Seasonal Christmas market on Fort Island at Madinat Jumeirah with festive stalls and food. Entry is free; what you buy is paid.",
-      "howToClaim": "Walk in during opening hours. Entry is free on a first come, first served basis.",
-      "conditions": [
-        "Free entry, first come first served",
-        "Parking is limited; a taxi is recommended",
-        "Paid parking at Madinat Jumeirah Conference Centre or Souk Madinat Jumeirah"
-      ],
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-27",
-      "hours": "Mon–Thu 3 pm–late · Fri–Sun 12 pm–late",
-      "typicalSavingAED": null,
-      "savingNote": "",
-      "sourceName": "Jumeirah (official)",
-      "sourceUrl": "https://www.jumeirah.com/en/stay/dubai/madinat-jumeirah/experiences/madinat-jumeirah-festive-market",
-      "lat": 25.1328,
-      "lng": 55.1843,
-      "precise": false,
-      "navQuery": "Madinat Jumeirah Fort Island Umm Suqeim Dubai",
-      "familyFriendly": true,
-      "addedOn": "2026-12-16",
-      "title_ar": "السوق الاحتفالي في مدينة جميرا: دخول مجاني",
-      "area_ar": "أم سقيم",
-      "badge_ar": "مجاني",
-      "description_ar": "سوق موسمي لعيد الميلاد في مدينة جميرا يضم أكشاكًا احتفالية ومأكولات. الدخول مجاني والمشتريات مدفوعة.",
-      "howToClaim_ar": "ادخل خلال ساعات العمل. الدخول مجاني حسب أسبقية الحضور.",
-      "conditions_ar": [
-        "دخول مجاني حسب أسبقية الحضور",
-        "المواقف محدودة ويُنصح باستخدام سيارة أجرة",
-        "مواقف مدفوعة في مركز مؤتمرات مدينة جميرا أو سوق مدينة جميرا"
-      ],
-      "hours_ar": "الإثنين–الخميس 3 م–وقت متأخر · الجمعة–الأحد 12 ظهرًا–وقت متأخر"
-    },
-    {
       "id": "nye-burj-khalifa-2027",
       "title": "New Year's Eve fireworks at Burj Khalifa: free public viewing",
       "venue": "Downtown Dubai public viewing areas (Sheikh Mohammed bin Rashid Boulevard)",
@@ -4313,49 +4199,6 @@
         "لا توجد مواقف عامة للسيارات؛ ويوصي المنظمون باستخدام المترو أو الحافلة أو سيارة الأجرة"
       ],
       "hours_ar": "تفتح البوابات 7 صباحًا"
-    },
-    {
-      "id": "dubai-safari-park-festive-2-plus-2-2026",
-      "title": "Dubai Safari Park: buy 2 Safari Bundles, get 2 free",
-      "venue": "Dubai Safari Park",
-      "area": "Al Warqa'a",
-      "emirate": "Dubai",
-      "category": "Outdoors",
-      "type": "BUNDLE",
-      "badge": "2+2 FREE",
-      "description": "For the festive season, Dubai Safari Park is selling four Safari Bundles for the price of two. Each bundle covers all six zones, the Explorer Safari tour, the shuttle train and a short Arabian Desert Safari.",
-      "howToClaim": "Book the Buy 2 Get 2 Free Safari Bundle in the Offers tab of the Dubai Safari Park tickets page for a visit between 18 and 27 December, and read the offer terms before booking.",
-      "conditions": [
-        "Valid for visits from 18 to 27 December 2026",
-        "AED 250 buys four Safari Bundles",
-        "Offer terms and conditions apply"
-      ],
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-27",
-      "hours": "Daily 9am–6pm, last entry 5pm",
-      "typicalSavingAED": null,
-      "savingNote": "Works out at AED 62.50 per person for a full Safari Bundle.",
-      "sourceName": "Dubai Safari Park (official)",
-      "sourceUrl": "https://dubaisafari.ae/tickets/?tab=offers",
-      "lat": 25.177,
-      "lng": 55.432,
-      "precise": false,
-      "navQuery": "Dubai Safari Park, Al Warqa'a, Dubai",
-      "familyFriendly": true,
-      "addedOn": "2026-12-23",
-      "title_ar": "دبي سفاري بارك: اشترِ باقتي سفاري واحصل على باقتين مجانًا",
-      "venue_ar": "دبي سفاري بارك",
-      "area_ar": "الورقاء",
-      "badge_ar": "2+2 مجانًا",
-      "description_ar": "بمناسبة موسم الأعياد، يبيع دبي سفاري بارك أربع باقات سفاري بسعر باقتين. وتشمل كل باقة المناطق الست وجولة إكسبلورر سفاري والقطار المكوكي ورحلة قصيرة في الصحراء العربية.",
-      "howToClaim_ar": "احجز عرض «اشترِ 2 واحصل على 2 مجانًا» لباقة السفاري من قسم العروض في صفحة تذاكر دبي سفاري بارك لزيارة بين 18 و27 ديسمبر، واطّلع على شروط العرض قبل الحجز.",
-      "conditions_ar": [
-        "صالح للزيارات من 18 إلى 27 ديسمبر 2026",
-        "250 درهمًا مقابل أربع باقات سفاري",
-        "تطبق شروط وأحكام العرض"
-      ],
-      "hours_ar": "يوميًا 9 ص–6 م، وآخر دخول 5 م",
-      "savingNote_ar": "تعادل 62.50 درهمًا للشخص مقابل باقة سفاري كاملة."
     },
     {
       "id": "sharjah-nye-fireworks-2027",
