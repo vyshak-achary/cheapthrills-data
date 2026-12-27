@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -4356,6 +4356,46 @@
       ],
       "hours_ar": "يوميًا 9 ص–6 م، وآخر دخول 5 م",
       "savingNote_ar": "تعادل 62.50 درهمًا للشخص مقابل باقة سفاري كاملة."
+    },
+    {
+      "id": "sharjah-nye-fireworks-2027",
+      "title": "Sharjah New Year's Eve fireworks: free at four waterfronts",
+      "venue": "Al Majaz Waterfront, Al Heera Beach, Kalba Beach and Khorfakkan Beach",
+      "area": "Al Majaz (pin); also Al Heera, Kalba and Khorfakkan",
+      "emirate": "Sharjah",
+      "category": "Events",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "Shurooq is putting on seven-minute midnight fireworks at four Sharjah waterfronts to welcome 2027, with live music, fire shows or flyboard shows during the evening. Watching is free.",
+      "howToClaim": "Go to Al Majaz Waterfront, Al Heera Beach, Kalba Beach or Khorfakkan Beach on 31 December and watch the midnight fireworks.",
+      "conditions": [
+        "Kalba Beach: other facilities not yet open and swimming prohibited",
+        "Dinners, cruises and Al Noor Island packages are paid"
+      ],
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "hours": "Shows from 8:30 pm · fireworks at midnight",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "Khaleej Times (23 Dec 2026)",
+      "sourceUrl": "https://www.khaleejtimes.com/new-year-2027-sharjah-fireworks-live-shows",
+      "lat": 25.3266,
+      "lng": 55.3854,
+      "precise": false,
+      "navQuery": "Al Majaz Waterfront Sharjah",
+      "familyFriendly": true,
+      "addedOn": "2026-12-27",
+      "title_ar": "ألعاب نارية ليلة رأس السنة في الشارقة: مجانية في أربع واجهات بحرية",
+      "venue_ar": "واجهة المجاز المائية وشاطئ الحيرة وشاطئ كلباء وشاطئ خورفكان",
+      "area_ar": "المجاز (الموقع على الخريطة)؛ وأيضًا الحيرة وكلباء وخورفكان",
+      "badge_ar": "مجاني",
+      "description_ar": "تنظم شروق عروض ألعاب نارية مدتها سبع دقائق عند منتصف الليل في أربع واجهات بحرية في الشارقة لاستقبال عام 2027، مع موسيقى حية وعروض نارية أو عروض فلاي بورد خلال المساء. المشاهدة مجانية.",
+      "howToClaim_ar": "توجّه إلى واجهة المجاز المائية أو شاطئ الحيرة أو شاطئ كلباء أو شاطئ خورفكان يوم 31 ديسمبر وشاهد الألعاب النارية عند منتصف الليل.",
+      "conditions_ar": [
+        "شاطئ كلباء: بقية المرافق لم تُفتح بعد والسباحة ممنوعة",
+        "العشاء والرحلات البحرية وباقات جزيرة النور مدفوعة"
+      ],
+      "hours_ar": "العروض من 8:30 م · الألعاب النارية عند منتصف الليل"
     }
   ]
 }
