@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -4239,6 +4239,83 @@
         "العشاء والرحلات البحرية وباقات جزيرة النور مدفوعة"
       ],
       "hours_ar": "العروض من 8:30 م · الألعاب النارية عند منتصف الليل"
+    },
+    {
+      "id": "dubai-flag-garden-2026",
+      "title": "UAE Flag Garden at Umm Suqeim Beach: free to visit",
+      "venue": "Flag Garden, Jumeirah Beach",
+      "area": "Umm Suqeim 2",
+      "emirate": "Dubai",
+      "category": "Outdoors",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "Brand Dubai's 13th Flag Garden fills the beachfront next to Burj Al Arab with nearly 10,000 UAE flags arranged as a giant portrait. It is a walk-through display open to everyone.",
+      "howToClaim": "Walk in from Umm Suqeim Beach; no ticket needed.",
+      "conditions": [
+        "Open until 10 January 2027"
+      ],
+      "startDate": "2026-11-03",
+      "endDate": "2027-01-10",
+      "hours": "",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "What's On (2 Nov 2026)",
+      "sourceUrl": "https://whatson.ae/2026/11/uae-flag-day-go-snap-happy-at-flag-garden-in-dubai/",
+      "lat": 25.15,
+      "lng": 55.1985,
+      "precise": false,
+      "navQuery": "Flag Garden Umm Suqeim Beach Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-28",
+      "title_ar": "حديقة علم الإمارات على شاطئ أم سقيم: زيارة مجانية",
+      "venue_ar": "حديقة العلم، شاطئ جميرا",
+      "area_ar": "أم سقيم 2",
+      "badge_ar": "مجاني",
+      "description_ar": "تزيّن النسخة الثالثة عشرة من حديقة العلم التي تنظمها براند دبي الواجهة البحرية بجوار برج العرب بنحو 10,000 علم إماراتي تشكّل صورة ضخمة. وهي معرض مفتوح للجميع يمكن التجول فيه.",
+      "howToClaim_ar": "ادخل سيرًا من شاطئ أم سقيم؛ لا حاجة إلى تذكرة.",
+      "conditions_ar": [
+        "مفتوحة حتى 10 يناير 2027"
+      ]
+    },
+    {
+      "id": "dm-farmers-market-quranic-park-s6",
+      "title": "Dubai Municipality Farmers' Market: free weekend market",
+      "venue": "Quranic Park",
+      "area": "Al Khawaneej",
+      "emirate": "Dubai",
+      "category": "Shopping",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "The sixth season of Dubai Municipality's Farmers' Market brings produce from Emirati farmers and local businesses to Quranic Park every weekend. It also has children's farming activities and free agricultural workshops.",
+      "howToClaim": "Go to Quranic Park on a Saturday or Sunday evening; entry to the market is free.",
+      "conditions": [
+        "Saturdays and Sundays only",
+        "Petting zoo has a separate AED 20 ticket"
+      ],
+      "startDate": "2026-11-28",
+      "endDate": "2027-01-31",
+      "hours": "Sat and Sun, 4:30 pm to 10 pm",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "Emirates 24|7 (15 Dec 2026)",
+      "sourceUrl": "https://www.emirates247.com/uae-guide/dubai-farmers-souq-2026-27-free-weekend-market-local-produce-and-family-activities/8841",
+      "lat": 25.2406,
+      "lng": 55.4708,
+      "precise": false,
+      "navQuery": "Quranic Park Al Khawaneej Dubai",
+      "familyFriendly": true,
+      "addedOn": "2026-12-28",
+      "title_ar": "سوق المزارعين من بلدية دبي: سوق مجاني في عطلة نهاية الأسبوع",
+      "venue_ar": "حديقة القرآن الكريم",
+      "area_ar": "الخوانيج",
+      "badge_ar": "مجاني",
+      "description_ar": "يجمع الموسم السادس من سوق المزارعين التابع لبلدية دبي منتجات المزارعين الإماراتيين والمشاريع المحلية في حديقة القرآن الكريم كل عطلة نهاية أسبوع، إلى جانب أنشطة زراعية للأطفال وورش زراعية مجانية.",
+      "howToClaim_ar": "توجّه إلى حديقة القرآن الكريم مساء السبت أو الأحد؛ الدخول إلى السوق مجاني.",
+      "conditions_ar": [
+        "أيام السبت والأحد فقط",
+        "حديقة الحيوانات الأليفة بتذكرة منفصلة قيمتها 20 درهم"
+      ],
+      "hours_ar": "السبت والأحد، من 4:30 مساءً حتى 10 مساءً"
     }
   ]
 }
