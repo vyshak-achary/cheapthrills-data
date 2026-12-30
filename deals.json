@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "verifiedOn": "2026-12-12",
   "region": "Dubai, Sharjah and Ajman, UAE",
   "deals": [
@@ -4316,6 +4316,42 @@
         "حديقة الحيوانات الأليفة بتذكرة منفصلة قيمتها 20 درهم"
       ],
       "hours_ar": "السبت والأحد، من 4:30 مساءً حتى 10 مساءً"
+    },
+    {
+      "id": "uae-swat-challenge-2027-free",
+      "title": "UAE SWAT Challenge 2027: free to watch",
+      "venue": "Al Ruwayyah Training City (Dubai SWAT Training Facility)",
+      "area": "Al Ruwayyah",
+      "emirate": "Dubai",
+      "category": "Events",
+      "type": "FREE",
+      "badge": "FREE",
+      "description": "Watch police tactical teams from around the world compete in the UAE SWAT Challenge in Dubai. Spectator admission is free.",
+      "howToClaim": "Book a free spectator ticket in advance on the Virgin Megastore ticketing platform, then attend on your chosen day.",
+      "conditions": [
+        "Free ticket must be booked in advance through Virgin Megastore"
+      ],
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-27",
+      "hours": "",
+      "typicalSavingAED": null,
+      "savingNote": "",
+      "sourceName": "Gulf News (24 Dec 2026)",
+      "sourceUrl": "https://gulfnews.com/uae/dubai/uae-swat-challenge-2027-free-dubai-tickets-now-available-1.500795102",
+      "lat": 25.1,
+      "lng": 55.5,
+      "precise": false,
+      "navQuery": "Al Ruwayyah Training City, Al Ruwayyah, Dubai",
+      "familyFriendly": false,
+      "addedOn": "2026-12-30",
+      "title_ar": "تحدي الإمارات لفرق التدخل السريع (سوات) 2027: مشاهدة مجانية",
+      "area_ar": "الروية",
+      "badge_ar": "مجاني",
+      "description_ar": "شاهد فرق التدخل الشرطية من مختلف دول العالم وهي تتنافس في تحدي الإمارات لفرق التدخل السريع في دبي. الدخول للمتفرجين مجاني.",
+      "howToClaim_ar": "احجز تذكرة متفرج مجانية مسبقًا عبر منصة تذاكر فيرجن ميغاستور، ثم احضر في اليوم الذي اخترته.",
+      "conditions_ar": [
+        "يجب حجز التذكرة المجانية مسبقًا عبر فيرجن ميغاستور"
+      ]
     }
   ]
 }
