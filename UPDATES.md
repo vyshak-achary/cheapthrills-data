@@ -100,3 +100,11 @@ Every change to `deals.json` is logged here, newest at the bottom.
 - Added: Souq Al Freej: free community market at Al Warqa Park — Al Warqa Park (Al Warqa'a 3), Dubai · FREE/FREE · 2027-01-08 to 2027-01-17, daily 4:30–10 pm · source: Dubai Municipality (official, 11 Dec 2026) https://www.dm.gov.ae/fifth-season-of-souq-al-freej/ (same dates in Emirates 24|7, 11 and 28 Dec 2026; map pin approximate)
 - Note: the undated Visit Dubai Souq Al Freej listing (Al Warqa 3, 13–29 Dec; Al Barsha, 3–19 Jan) matches the 2024–25 season reported by Gulf News (9 Jan 2025), so it was not treated as a conflict.
 - Skipped: etisalat MOTB Season 14, The Square, Nad Al Sheba (What's On, 28 Dec, says free entry but gives both 8 Jan and 14 Jan as start dates; Visit Dubai and Gulf News give 8–24 Jan but no entry terms); Ajman NYE 2027 fireworks at five sites (Gulf News, 30 Dec, and Khaleej Times give locations but no free-viewing statement); "free escape room" at Dubai Mall to 8 Jan (only a Platinumlist headline, no details found); Sharjah Old Cars Festival, 21–24 Jan (Khaleej Times gives no venue or entry terms); Sharjah Literature Festival, 11–17 Jan (WAM article could not be opened, no entry terms); Ajman Motor Festival, City Centre Ajman, 27–28 Jan (outside 30-day window, no year or price); Sikka Art & Design Festival 2027 (no entry terms found); Platinumlist NYE weekend guide (29 Dec) and What's On January guide (28 Dec) (no new free or discounted items not already listed); Time Out Dubai January pages (could not be opened).
+
+## 2027-01-01 · automatic clean-up (version 20)
+- Removed (ended 2026-12-31): E88 Market: free entry winter market — Al Jawaher Reception & Convention Centre (Almas Hall parking), Sharjah
+- Removed (ended 2026-12-31): Ajman Museum: free entry — Ajman Museum, Ajman
+- Removed (ended 2026-12-31): Masfout Museum: free entry — Masfout Museum, Ajman
+- Removed (ended 2026-12-31): New Year's Eve fireworks at Burj Khalifa: free public viewing — Downtown Dubai public viewing areas (Sheikh Mohammed bin Rashid Boulevard), Dubai
+- Removed (ended 2026-12-31): New Year's Eve at JLT Park: free entry — JLT Park, Gate 2, Dubai
+- Removed (ended 2026-12-31): Sharjah New Year's Eve fireworks: free at four waterfronts — Al Majaz Waterfront, Al Heera Beach, Kalba Beach and Khorfakkan Beach, Sharjah
